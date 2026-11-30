@@ -2,41 +2,42 @@
 
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>O seu sistema calcula o imposto novo certo? Confira com a calculadora aberta da Receita</title>
 <meta content="Kit grátis (não oficial) que explica e põe para rodar os 3 programas abertos pela Receita Federal: calculadora da CBS, IBS e Imposto Seletivo, do Simples Nacional e gerador de DANFSe. Teste do motor oficial para empresas, contadores e devs." name="description"/>
 <meta content="Calculadora aberta: confira se o seu sistema calcula a CBS e o IBS certo" property="og:title"/>
 <meta content="A Receita abriu a calculadora que ela usa. Rode a mesma nota no seu sistema e nela, e veja se bate. Kit grátis." property="og:description"/>
-<meta content="https://inematds.github.io/calculadora-da-reforma/guia/assets/banner.jpg" property="og:image"/>
+<meta content="https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/../capa/capa.png" property="og:image"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
-    --fill:#FACC15; --tint:rgba(250,204,21,.12); --ok:#7CE0C6; --bad:#F0918A;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
+    --fill:#6C67BD; --tint:rgba(250,204,21,.12); --ok:#6C67BD; --bad:#F0918A;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#a16207; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
-    --fill:#FACC15; --tint:#FEF9C3; --ok:#0E6B55; --bad:#A83426;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
+    --fill:#6C67BD; --tint:#6C67BD; --ok:#0E6B55; --bad:#A83426;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
   body.light pre{background:#0e0e14;color:#d6d6e0}
   body.light pre .c{color:#8a8a98}
-  body.light pre .k{color:#f0c070}
+  body.light pre .k{color:#aa85b1}
   body.light nav{background:rgba(246,247,249,.85)}
-  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#FACC15 55%)}
+  body.light .amb{color:var(--txt);background:linear-gradient(transparent 55%,#6C67BD 55%)}
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
   a{color:var(--amb);text-decoration:none}
-  body.light main a:not(.btn),body.light footer a{color:#854d0e;text-decoration:underline;text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light main a:not(.btn),body.light footer a{color:#6C67BD;text-decoration:underline;text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   code,pre{font-family:"JetBrains Mono",monospace}
   p code,li code,td code{font-size:.9em;background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:.05em .35em}
   .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
@@ -47,8 +48,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb);white-space:nowrap}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .inema:hover{filter:brightness(1.15)}
+  nav .arckhe{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .arckhe:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -58,7 +59,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:var(--tint)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--fill);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--fill);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   nav .links a.sec{white-space:nowrap}
   @media(max-width:1360px){nav .links a.opt{display:none}}
@@ -97,7 +98,7 @@
   pre .c{color:#7d7d8a} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:28px}
   .step>div{min-width:0}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--fill);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .5em}
   .quem{display:inline-block;font-family:Sora;font-size:.75rem;letter-spacing:.06em;color:var(--txt);background:var(--tint);border:1px solid var(--line);border-radius:999px;padding:.1em .7em;margin-left:.5em;vertical-align:middle;font-weight:600}
@@ -131,10 +132,10 @@
   .card ul{margin:8px 0 0;padding-left:20px}.card li{margin:5px 0}
   /* prova */
   .prova{background:var(--card);border:1px solid var(--amb);border-radius:16px;padding:26px 26px 22px;margin-top:6px}
-  body.light .prova{border-color:#EAB308}
+  body.light .prova{border-color:#6C67BD}
   .tl{list-style:none;margin:0;padding:0;counter-reset:t}
   .tl li{position:relative;padding:0 0 18px 48px;counter-increment:t}
-  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#1a1206;font:800 .95rem/32px Sora,sans-serif;text-align:center}
+  .tl li::before{content:counter(t);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:10px;background:var(--fill);color:#0a0a14;font:800 .95rem/32px Sora,sans-serif;text-align:center}
   .tl li::after{content:"";position:absolute;left:15px;top:36px;bottom:4px;width:2px;background:var(--line)}
   .tl li:last-child::after{display:none}
   .tl b{font-family:Sora}
@@ -157,9 +158,9 @@
 <a class="brand" href="#top"><span class="emoji">🧮</span> Calculadora aberta</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="inema" href="https://inema.club" rel="noopener" target="_blank">INEMA.CLUB</a>
+<a class="arckhe" href="https://arckhe.club" rel="noopener" target="_blank">ARCKHé AI</a>
 <span class="sep">-</span>
-<a class="pro" href="https://inema.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://arckhe.pro" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#explicado">O ganho</a>
@@ -171,7 +172,7 @@
 <a class="sec opt" href="#prova">A prova</a>
 <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 <button aria-label="Alternar tema" class="tgl" id="themeToggle" title="Alternar tema">🌙</button>
-<a class="btn" href="https://github.com/inematds/calculadora-da-reforma" rel="noopener" target="_blank">GitHub</a>
+<a class="btn" href="https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma" rel="noopener" target="_blank">GitHub</a>
 </div>
 </div></nav>
 <header class="hero" id="top">
@@ -185,16 +186,16 @@
 <a class="btn" href="#explicado">O que você ganha</a>
 <a class="btn ghost" href="#comecar">Como começar</a>
 </div>
-<a class="oficial" href="https://github.com/ReceitaFederal" rel="noopener" target="_blank"><img alt="Logo da Receita Federal" src="assets/receita-github.jpg"/><span>Código oficial no GitHub da <strong>Receita Federal</strong>: github.com/ReceitaFederal<small>O logo indica de onde vem o código. Este kit é do INEMA, não da Receita.</small></span></a>
+<a class="oficial" href="https://github.com/ReceitaFederal" rel="noopener" target="_blank"><img alt="Logo da Receita Federal" src="assets/receita-github.jpg"/><span>Código oficial no GitHub da <strong>Receita Federal</strong>: github.com/ReceitaFederal<small>O logo indica de onde vem o código. Este kit é do ARCKHé AI, não da Receita.</small></span></a>
 </div>
-<figure><img alt="Calculadora aberta: confira se o seu sistema calcula a CBS e o IBS certo antes de 2027" src="assets/banner.jpg"/></figure>
+<figure><img alt="Calculadora aberta: confira se o seu sistema calcula a CBS e o IBS certo antes de 2027" src="../capa/capa.png"/></figure>
 </div>
 </header>
 <main>
 <section class="resumo" id="resumo"><div class="wrap">
 <span class="chip">Em uma frase</span>
-<p><strong>Este kit explica e põe para funcionar os três programas que a Receita Federal abriu no GitHub em novembro de 2026:</strong> a calculadora da CBS (o imposto federal novo), do IBS (o de estados e municípios) e do Imposto Seletivo (o que pesa sobre produtos como bebida e cigarro), para as empresas que não são do Simples, a calculadora do Simples Nacional e o gerador do PDF da nota de serviço (DANFSe). Ele serve para empresas, contadores, desenvolvedores e curiosos. O kit traz o <strong>teste do motor oficial</strong>: a mesma operação calculada no seu sistema e no programa da Receita, lado a lado, com a diferença apontada. Você pede à sua IA que leia o kit e mostre o resultado. Quem não usa IA entrega o kit ao TI ou ao fornecedor do sistema. Não é produto da Receita: é um kit do INEMA feito sobre o código aberto dela (<a href="#base">veja as fontes</a>).</p>
-<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Calculadora aberta: o que foi aberto, para quem serve, teste do motor oficial, novidades de novembro, como começar, grátis no inema.club" loading="lazy" src="assets/banner-grade.jpg" style="width:100%;display:block"/></figure>
+<p><strong>Este kit explica e põe para funcionar os três programas que a Receita Federal abriu no GitHub em novembro de 2026:</strong> a calculadora da CBS (o imposto federal novo), do IBS (o de estados e municípios) e do Imposto Seletivo (o que pesa sobre produtos como bebida e cigarro), para as empresas que não são do Simples, a calculadora do Simples Nacional e o gerador do PDF da nota de serviço (DANFSe). Ele serve para empresas, contadores, desenvolvedores e curiosos. O kit traz o <strong>teste do motor oficial</strong>: a mesma operação calculada no seu sistema e no programa da Receita, lado a lado, com a diferença apontada. Você pede à sua IA que leia o kit e mostre o resultado. Quem não usa IA entrega o kit ao TI ou ao fornecedor do sistema. Não é produto da Receita: é um kit do ARCKHé AI feito sobre o código aberto dela (<a href="#base">veja as fontes</a>).</p>
+<figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img alt="Calculadora aberta: o que foi aberto, para quem serve, teste do motor oficial, novidades de novembro, como começar, grátis no arckhe.club" loading="lazy" src="assets/../capa/capa.png" style="width:100%;display:block"/></figure>
 </div></section>
 <section id="explicado"><div class="wrap">
 <span class="chip">O ganho</span>
@@ -285,7 +286,7 @@
 </div>
 <p class="mut" style="margin-top:20px">Não precisa entender o texto abaixo: ele é para a IA. Copie e cole.</p>
 <div class="pedido" style="margin-top:8px;position:relative">
-<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o kit "calculadora-da-reforma" em https://github.com/inematds/calculadora-da-reforma (o README explica tudo, inclusive a instalação técnica).
+<pre id="pedidoTxt" style="white-space:pre-wrap">Leia o kit "calculadora-da-reforma" em https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma (o README explica tudo, inclusive a instalação técnica).
 Depois, neste computador:
 1. Confira se o código da Receita Federal é o original (script conferir-origem) e me diga o resultado.
 2. Veja se tenho o que precisa (Java 25; Go só para o PDF da nota). Se faltar, me explique o que falta e espere o meu sim antes de baixar qualquer coisa.
@@ -296,19 +297,19 @@ Não mude nada no meu sistema nem nos meus arquivos. Mostre o plano e espere eu 
 </div>
 <div class="grid g2" style="margin-top:16px">
 <div class="card"><h3>🌐 Quer só usar, sem instalar nada?</h3><p>A Receita deixa a mesma calculadora num site, sem login: abre no navegador, você preenche a venda e vê a CBS, o IBS e o Imposto Seletivo de cada item. Em 24/11/2026 o site rodava a versão 1.7.2, a mesma do GitHub.</p><p>Ali o que você digita vai para o site da Receita, e é uma venda por vez. O teste do motor oficial, que compara a planilha inteira com o seu sistema, roda no computador.</p><p><a class="btn" href="https://piloto-cbs.tributos.gov.br/servico/calculadora-consumo/calculadora" rel="noopener" target="_blank">Abrir a calculadora online</a></p></div>
-<div class="card"><h3>⬇️ Onde baixar o programa?</h3><p>A Receita não publica um instalador pronto: as versões no GitHub dela trazem só o código. Por isso o pedido acima manda a IA baixar o código direto da Receita e montar o programa no seu computador, sem você mexer em arquivo.</p><p>Se quiser os arquivos mesmo assim:</p><p><a class="btn ghost" href="https://github.com/inematds/calculadora-da-reforma/archive/refs/heads/main.zip">Baixar o kit (ZIP)</a> <a class="btn ghost" href="https://github.com/ReceitaFederal" rel="noopener" target="_blank">Código da Receita</a></p></div>
+<div class="card"><h3>⬇️ Onde baixar o programa?</h3><p>A Receita não publica um instalador pronto: as versões no GitHub dela trazem só o código. Por isso o pedido acima manda a IA baixar o código direto da Receita e montar o programa no seu computador, sem você mexer em arquivo.</p><p>Se quiser os arquivos mesmo assim:</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma/archive/refs/heads/main.zip">Baixar o kit (ZIP)</a> <a class="btn ghost" href="https://github.com/ReceitaFederal" rel="noopener" target="_blank">Código da Receita</a></p></div>
 </div>
 <div class="grid g2" style="margin-top:16px">
 <div class="card"><h3>🤝 Não usa IA no computador?</h3><p>Leve este guia ao seu TI ou ao fornecedor do sistema de notas. Peça que eles rodem o teste do motor oficial com as suas vendas mais comuns e devolvam a tabela com "igual" e "diferente" de cada item, com a data e a versão da calculadora. Isso vira o seu registro de que conferiu.</p></div>
 <div class="card"><h3>💻 Windows, Mac ou Linux?</h3><p>Os programas da Receita rodam nos três, e os repositórios dela trazem os comandos para Windows. Nós testamos só em Linux. Os atalhos do kit são para Linux e Mac, então no Windows a IA pode precisar de um passo a mais: ela segue os comandos para Windows da própria Receita, e você confere a mesma tabela no fim.</p></div>
 </div>
 <p class="mut" style="margin-top:14px">Lembrete: o resultado é uma referência forte para conferir, não é lei. A responsabilidade pelo imposto continua de quem emite a nota.</p>
-<div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere fazer à mão?</h3><p>Os comandos, os exemplos, as armadilhas que achamos e as medições estão no README do GitHub.</p><p><a class="btn ghost" href="https://github.com/inematds/calculadora-da-reforma#instalação-técnica" rel="noopener" target="_blank">Ver a instalação técnica</a></p></div>
+<div class="card" style="margin-top:16px"><h3>🛠️ É técnico e prefere fazer à mão?</h3><p>Os comandos, os exemplos, as armadilhas que achamos e as medições estão no README do GitHub.</p><p><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma#instalação-técnica" rel="noopener" target="_blank">Ver a instalação técnica</a></p></div>
 </div></section>
 <section id="base"><div class="wrap">
 <span class="chip">De onde vem</span>
 <h2>A base é <span class="amb">oficial</span>; o kit é nosso</h2>
-<p class="sub">O código é da Receita Federal, feito com o Serpro, a empresa de tecnologia do governo federal. O kit (explicações, scripts e exemplos) é do INEMA, sem ligação com a Receita.</p>
+<p class="sub">O código é da Receita Federal, feito com o Serpro, a empresa de tecnologia do governo federal. O kit (explicações, scripts e exemplos) é do ARCKHé AI, sem ligação com a Receita.</p>
 <div class="grid g3">
 <div class="card"><h3>📜 A Portaria</h3><p>Portaria Cotec nº 342, de 12/11/2026: autoriza abrir os três repositórios, registra os códigos de conferência de cada versão inicial e diz que a publicação não traz suporte nem efeito de lei.</p><p><a href="https://www.in.gov.br/web/dou/-/portaria-cotec-n-342-de-12-de-novembro-de-2026-744398356" rel="noopener" target="_blank">Diário Oficial da União</a></p></div>
 <div class="card"><h3>📰 O anúncio</h3><p>A Receita explica por que abriu: transparência, segurança jurídica e um componente oficial para ser ligado aos sistemas que as empresas já usam.</p><p><a href="https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/receita-federal-publica-primeiro-codigo-fonte-aberto-no-github-e-amplia-transparencia-da-reforma-tributaria" rel="noopener" target="_blank">Notícia da Receita Federal</a></p></div>
@@ -331,7 +332,7 @@ Não mude nada no meu sistema nem nos meus arquivos. Mostre o plano e espere eu 
 <li><b>O teste do motor oficial marcou "DIFERENTE".</b><br/><span class="mut">O motor da Receita deu R$ 42,24, com a memória: "Alíquota reduzida em 60%, Art. 129".</span></li>
 <li><b>E apontou a entrada errada.</b><br/><span class="mut">Um item com o código do produto (a NCM, que vai na nota) trocado voltou com o aviso "NCM não vinculada", antes de virar nota.</span></li>
 </ol>
-<p class="rod">Os números, as versões e as armadilhas que achamos no caminho estão em <a href="https://github.com/inematds/calculadora-da-reforma/blob/main/kit/MEDICOES.md" rel="noopener" target="_blank">MEDICOES.md</a>.</p>
+<p class="rod">Os números, as versões e as armadilhas que achamos no caminho estão em <a href="https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma/blob/main/kit/MEDICOES.md" rel="noopener" target="_blank">MEDICOES.md</a>.</p>
 </div>
 </div></section>
 <section id="faq"><div class="wrap">
@@ -345,15 +346,15 @@ Não mude nada no meu sistema nem nos meus arquivos. Mostre o plano e espere eu 
 <div class="card"><h3>Serve para quem é do Simples?</h3><p>Sim, tem uma calculadora só para o Simples. Ela precisa da alíquota efetiva, que sai da apuração mensal (PGDAS-D).</p></div>
 <div class="card"><h3>Posso vender um produto feito com isso?</h3><p>A licença MIT deixa. Só não pode usar o nome nem os símbolos da Receita para sugerir que o produto é oficial, e a responsabilidade pelo cálculo é sua.</p></div>
 </div>
-<p class="fonte" style="margin-top:22px">E você: o sistema da sua empresa já calcula a CBS de 2027, ou ainda está confiando sem conferir? Grátis no inema.club, direto na internet.</p>
+<p class="fonte" style="margin-top:22px">E você: o sistema da sua empresa já calcula a CBS de 2027, ou ainda está confiando sem conferir? Grátis no arckhe.club, direto na internet.</p>
 </div></section>
 </main>
 <footer>
 <div class="wrap">
 <div class="pill">Código aberto da Receita Federal</div><div class="pill">Kit grátis e não oficial</div><div class="pill">PT · EN · ES</div>
-<p style="margin-top:18px">Calculadora aberta · kit não oficial do INEMA sobre o código aberto da Receita Federal · grátis no inema.club, direto na internet ·
-      <a href="https://github.com/inematds/calculadora-da-reforma">inematds/calculadora-da-reforma</a> ·
-      <a href="https://inema.club">INEMA.CLUB</a></p>
+<p style="margin-top:18px">Calculadora aberta · kit não oficial do ARCKHé AI sobre o código aberto da Receita Federal · grátis no arckhe.club, direto na internet ·
+      <a href="https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma">linnoff88-dev/calculadora-da-reforma</a> ·
+      <a href="https://arckhe.club">ARCKHé AI</a></p>
 </div>
 </footer>
 <script>
@@ -376,4 +377,4 @@ Não mude nada no meu sistema nem nos meus arquivos. Mostre o plano e espere eu 
   })();
 </script>
 </body>
-<link href="https://inematds.github.io/calculadora-da-reforma/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/calculadora-da-reforma/guia/en/" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/calculadora-da-reforma/guia/es/" hreflang="es" rel="alternate"/></head></html>
+<link href="https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/en/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/es/" hreflang="es" rel="alternate"/></head></html>

@@ -36,7 +36,7 @@ Bate com o total publicado no `docs/exemplos.md` do repositório oficial.
 
 NFC-e real de 06/11/2026, supermercado de Canela/RS, 121 linhas, R$ 1.512,15 (dados pessoais e da loja fora). Transcrita em `exemplos/supermercado-janeiro-itens.py` (a soma confere com o total da nota). Entrada e resposta: `exemplos/operacao-supermercado-janeiro-cbs-8-8.json`, `...-11-3.json`, `resposta-supermercado-janeiro-*.json`. Data do fato gerador 15/01/2027, município 4304408, IBS 0,05% + 0,05%.
 
-A nota não traz NCM: o INEMA escolheu o código de cada produto e conferiu o enquadramento no texto do anexo na própria base do programa. Supõe loja no regime regular e usa o valor de cada linha como base.
+A nota não traz NCM: o ARCKHé AI escolheu o código de cada produto e conferiu o enquadramento no texto do anexo na própria base do programa. Supõe loja no regime regular e usa o valor de cada linha como base.
 
 | Grupo | Produtos | Base | CBS 8,8% | CBS 11,3% |
 |---|---|---|---|---|

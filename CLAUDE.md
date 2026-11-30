@@ -1,8 +1,8 @@
 # CLAUDE.md — calculadora-da-reforma
 
-Kit INEMA (não oficial) sobre os 3 repositórios abertos da Receita Federal (Portaria Cotec 342/2026). Conta/autor: inematds <inematds@gmail.com>.
+Kit ARCKHé AI (não oficial) sobre os 3 repositórios abertos da Receita Federal (Portaria Cotec 342/2026). Conta/autor: linnoff88-dev <linnoff88-dev@gmail.com>.
 Guia em guia/ (PT, en/, es/). Números só os medidos em kit/MEDICOES.md; datas e alíquotas com fonte em kit/NOVIDADES.md.
-Nunca usar nome/símbolo da Receita como endosso; nunca copiar o código da Receita para cá (o script baixa da fonte). Exceção (Nei, 24/11/2026): o logo da conta github.com/ReceitaFederal pode aparecer como FONTE, com link para ela e a frase "o logo indica de onde vem o código; este kit é do INEMA, não da Receita" (hero, #base, README).
+Nunca usar nome/símbolo da Receita como endosso; nunca copiar o código da Receita para cá (o script baixa da fonte). Exceção (Nei, 24/11/2026): o logo da conta github.com/ReceitaFederal pode aparecer como FONTE, com link para ela e a frase "o logo indica de onde vem o código; este kit é do ARCKHé AI, não da Receita" (hero, #base, README).
 
 ## Self-learning
 

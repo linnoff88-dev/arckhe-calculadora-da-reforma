@@ -2,15 +2,15 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Calculadora abierta](guia/assets/banner-es.jpg)](https://inematds.github.io/calculadora-da-reforma/guia/es/)
+[![Calculadora abierta](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/es/)
 
 ## Qué es
 
-Este kit explica y pone en marcha los tres programas que la Receita Federal publicó en GitHub en noviembre de 2026: la calculadora de la CBS, el IBS y el Impuesto Selectivo (empresas del régimen regular), la calculadora del Simples Nacional y el generador del PDF de la factura de servicios (DANFSe). Está dirigido a empresas, contadores, desarrolladores y personas curiosas. El kit incluye la **prueba del motor oficial**: la misma operación calculada en tu sistema y en el programa de la Receita, una al lado de la otra, con la diferencia señalada. Pídele a tu IA que lea el kit y te muestre el resultado. Si prefieres hacerlo manualmente, necesitas una computadora con Java 25. **No es un producto de la Receita**: es un kit de INEMA basado en su código abierto.
+Este kit explica y pone en marcha los tres programas que la Receita Federal publicó en GitHub en noviembre de 2026: la calculadora de la CBS, el IBS y el Impuesto Selectivo (empresas del régimen regular), la calculadora del Simples Nacional y el generador del PDF de la factura de servicios (DANFSe). Está dirigido a empresas, contadores, desarrolladores y personas curiosas. El kit incluye la **prueba del motor oficial**: la misma operación calculada en tu sistema y en el programa de la Receita, una al lado de la otra, con la diferencia señalada. Pídele a tu IA que lea el kit y te muestre el resultado. Si prefieres hacerlo manualmente, necesitas una computadora con Java 25. **No es un producto de la Receita**: es un kit de ARCKHé AI basado en su código abierto.
 
 ## 📖 Guía de uso
 
-Guía completa (qué es, para quién, novedades de noviembre, cómo empezar): **https://inematds.github.io/calculadora-da-reforma/guia/es/**
+Guía completa (qué es, para quién, novedades de noviembre, cómo empezar): **https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/es/**
 
 <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
 
@@ -19,7 +19,7 @@ Guía completa (qué es, para quién, novedades de noviembre, cómo empezar): **
 Abre Claude Code o Codex en una carpeta de tu computadora y pega esto:
 
 ```text
-Lee el kit "calculadora-da-reforma" en https://github.com/inematds/calculadora-da-reforma (el README explica todo, incluida la instalación técnica).
+Lee el kit "calculadora-da-reforma" en https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma (el README explica todo, incluida la instalación técnica).
 Luego, en esta computadora:
 1. Comprueba si el código de la Receita Federal es el original (script conferir-origem) y dime el resultado.
 2. Revisa si tengo lo necesario (Java 25; Go solo para el PDF de la factura). Si falta algo, explícame qué falta y espera a que te diga que sí antes de descargar cualquier cosa.
@@ -34,7 +34,7 @@ La Receita mantiene la misma calculadora en un sitio web, sin inicio de sesión:
 
 ## Dónde descargar
 
-La Receita no publica un instalador listo: las versiones en su GitHub traen solo el código, y `subir-calculadoras.sh` (o tu IA, con el pedido de arriba) descarga y arma el programa. Archivos: [kit en ZIP](https://github.com/inematds/calculadora-da-reforma/archive/refs/heads/main.zip) · <a href="https://github.com/ReceitaFederal"><img src="guia/assets/receita-github.jpg" width="28" alt="Receita Federal" align="absmiddle"></a> código oficial en **[github.com/ReceitaFederal](https://github.com/ReceitaFederal)** (el logo indica de dónde viene el código; este kit es del INEMA, no de la Receita).
+La Receita no publica un instalador listo: las versiones en su GitHub traen solo el código, y `subir-calculadoras.sh` (o tu IA, con el pedido de arriba) descarga y arma el programa. Archivos: [kit en ZIP](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma/archive/refs/heads/main.zip) · <a href="https://github.com/ReceitaFederal"><img src="guia/assets/receita-github.jpg" width="28" alt="Receita Federal" align="absmiddle"></a> código oficial en **[github.com/ReceitaFederal](https://github.com/ReceitaFederal)** (el logo indica de dónde viene el código; este kit es del ARCKHé AI, no de la Receita).
 
 ## Qué hay aquí
 
@@ -65,7 +65,7 @@ La Receita no publica un instalador listo: las versiones en su GitHub traen solo
 ### Paso a paso
 
 ```bash
-git clone https://github.com/inematds/calculadora-da-reforma && cd calculadora-da-reforma
+git clone https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma && cd calculadora-da-reforma
 
 # 1. Comprobar el origen (compara las etiquetas iniciales con los commits de la Portaria)
 bash kit/scripts/conferir-origem.sh
@@ -136,4 +136,4 @@ Kit (textos, scripts, ejemplos): MIT. El código de la Receita Federal se rige p
 
 ---
 
-Gratis en [inema.club](https://inema.club), directamente en internet.
+Gratis en [arckhe.club](https://arckhe.club), directamente en internet.

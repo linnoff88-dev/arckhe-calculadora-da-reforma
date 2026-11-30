@@ -5,14 +5,14 @@ import re
 from pathlib import Path
 
 G = Path(__file__).resolve().parents[2] / "guia"
-P = {'en': '''Read the "calculadora-da-reforma" kit at https://github.com/inematds/calculadora-da-reforma (the README explains everything, including the technical setup).
+P = {'en': '''Read the "calculadora-da-reforma" kit at https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma (the README explains everything, including the technical setup).
 Then, on this computer:
 1. Check that the Receita Federal code is the original (conferir-origem script) and tell me the result.
 2. See if I have what is needed (Java 25; Go only for the service invoice PDF). If something is missing, explain what and wait for my yes before downloading anything.
 3. Start the calculator and run the official example. Show me in plain English the tax on each item and why.
 4. Explain how to fill in the template spreadsheet kit/exemplos/minhas-vendas.csv with my company's sales, and run the test with it.
 Do not change anything in my system or my files. Show me the plan and wait for me to say yes.''',
-     'es': '''Lee el kit "calculadora-da-reforma" en https://github.com/inematds/calculadora-da-reforma (el README lo explica todo, incluida la instalación técnica).
+     'es': '''Lee el kit "calculadora-da-reforma" en https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma (el README lo explica todo, incluida la instalación técnica).
 Después, en este computador:
 1. Verifica que el código de la Receita Federal sea el original (script conferir-origem) y dime el resultado.
 2. Mira si tengo lo necesario (Java 25; Go solo para el PDF de la factura de servicios). Si falta algo, explícame qué y espera mi sí antes de descargar nada.
