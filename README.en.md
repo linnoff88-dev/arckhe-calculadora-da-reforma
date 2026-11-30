@@ -136,4 +136,4 @@ Kit (texts, scripts, examples): MIT. The Federal Revenue Service code follows th
 
 ---
 
-Free at [arckhe.club](https://arckhe.club), directly on the internet.
+Free at [linnoff88-dev.github.io/arckhe-calculadora-da-reforma](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/), directly on the internet.

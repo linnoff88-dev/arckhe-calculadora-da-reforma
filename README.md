@@ -136,4 +136,4 @@ Kit (textos, scripts, exemplos): MIT. O código da Receita Federal segue a licen
 
 ---
 
-Grátis no [arckhe.club](https://arckhe.club), direto na internet.
+Grátis no [linnoff88-dev.github.io/arckhe-calculadora-da-reforma](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/), direto na internet.
