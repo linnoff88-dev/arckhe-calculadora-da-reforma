@@ -2,11 +2,11 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Calculadora abierta](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/es/)
+[![Calculadora abierta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/es/)
 
 ## Qué es
 
-Este kit explica y pone en marcha los tres programas que la Receita Federal publicó en GitHub en noviembre de 2026: la calculadora de la CBS, el IBS y el Impuesto Selectivo (empresas del régimen regular), la calculadora del Simples Nacional y el generador del PDF de la factura de servicios (DANFSe). Está dirigido a empresas, contadores, desarrolladores y personas curiosas. El kit incluye la **prueba del motor oficial**: la misma operación calculada en tu sistema y en el programa de la Receita, una al lado de la otra, con la diferencia señalada. Pídele a tu IA que lea el kit y te muestre el resultado. Si prefieres hacerlo manualmente, necesitas una computadora con Java 25. **No es un producto de la Receita**: es un kit de ARCKHé AI basado en su código abierto.
+Este kit explica y pone en marcha los tres programas que la Receita Federal publicó en GitHub en noviembre de 2026: la calculadora de la CBS, el IBS y el Impuesto Selectivo (empresas del régimen regular), la calculadora del Simples Nacional y el generador del PDF de la factura de servicios (DANFSe). Está dirigido a empresas, contadores, desarrolladores y personas curiosas. El kit incluye la **prueba del motor oficial**: la misma operación calculada en tu sistema y en el programa de la Receita, una al lado de la otra, con la diferencia señalada. Pídele a tu IA que lea el kit y te muestre el resultado. Si prefieres hacerlo manualmente, necesitas una computadora con Java 25. **No es un producto de la Receita**: es un kit de ARCKHÉ AI basado en su código abierto.
 
 ## 📖 Guía de uso
 
@@ -34,7 +34,7 @@ La Receita mantiene la misma calculadora en un sitio web, sin inicio de sesión:
 
 ## Dónde descargar
 
-La Receita no publica un instalador listo: las versiones en su GitHub traen solo el código, y `subir-calculadoras.sh` (o tu IA, con el pedido de arriba) descarga y arma el programa. Archivos: [kit en ZIP](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma/archive/refs/heads/main.zip) · <a href="https://github.com/ReceitaFederal"><img src="guia/assets/receita-github.jpg" width="28" alt="Receita Federal" align="absmiddle"></a> código oficial en **[github.com/ReceitaFederal](https://github.com/ReceitaFederal)** (el logo indica de dónde viene el código; este kit es del ARCKHé AI, no de la Receita).
+La Receita no publica un instalador listo: las versiones en su GitHub traen solo el código, y `subir-calculadoras.sh` (o tu IA, con el pedido de arriba) descarga y arma el programa. Archivos: [kit en ZIP](https://github.com/linnoff88-dev/arckhe-calculadora-da-reforma/archive/refs/heads/main.zip) · <a href="https://github.com/ReceitaFederal"><img src="guia/assets/receita-github.jpg" width="28" alt="Receita Federal" align="absmiddle"></a> código oficial en **[github.com/ReceitaFederal](https://github.com/ReceitaFederal)** (el logo indica de dónde viene el código; este kit es del ARCKHÉ AI, no de la Receita).
 
 ## Qué hay aquí
 
@@ -136,4 +136,4 @@ Kit (textos, scripts, ejemplos): MIT. El código de la Receita Federal se rige p
 
 ---
 
-Gratis en [linnoff88-dev.github.io/arckhe-calculadora-da-reforma](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/), directamente en internet.
+Gratis en [https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/arckhe-calculadora-da-reforma](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/), directamente en internet.
