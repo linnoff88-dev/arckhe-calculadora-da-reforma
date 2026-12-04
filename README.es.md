@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Calculadora abierta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/es/)
+[![Calculadora abierta](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/)](https://linnoff88-dev.github.io/arckhe-calculadora-da-reforma/guia/es/)
 
 ## Qué es
 
